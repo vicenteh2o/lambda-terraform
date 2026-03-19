@@ -1,0 +1,13 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+
+# Terraform directory
+.terraform/
+
+# Generated zip
+*.zip
+
+# macOS
+.DS_Store
+**/.DS_Store
